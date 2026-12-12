@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-phase.jpg", "query": "?shot=phase" },
+  { "name": "3-shift.jpg", "query": "?shot=shift" },
+  { "name": "4-scale.jpg", "query": "?shot=scale" }
+]
